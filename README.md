@@ -1,5 +1,9 @@
 # FeiNiu TV Music — 飞牛 fnOS NAS 专用 Android TV 音乐播放器
 
+> ⚠️ **本 README 停在 Phase 1，已经过时。**
+> 现状、架构、铁律、真机踩坑与待办看 **[`docs/HANDOFF.md`](docs/HANDOFF.md)**；
+> 在此仓库里干活（含 AI agent）先读 **[`AGENTS.md`](AGENTS.md)**。
+
 > 专为「飞牛 NAS + 客厅电视」设计的遥控器优先（D-pad First）音乐播放器。
 > Phase 1 目标：**验证并跑通最基础的播放闭环**——TV / Flutter → 局域网飞牛 NAS → 登录飞牛音乐 → 读取歌曲/专辑/歌手 → 选曲 → 成功播放并听到声音。
 
