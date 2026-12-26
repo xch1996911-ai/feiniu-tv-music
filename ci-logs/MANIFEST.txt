@@ -4,8 +4,8 @@
 所有 APK 来自同一 commit、同一份 Dart 业务代码，只有构建配置不同。
 
 [A] app-hisense-no-impeller-debug.apk
-    字节数          : 126,016,632
-    sha256          : 9205e5acf980d49b01b8cf82c6ce9161ee204cf818beb584343c70133362e832
+    字节数          : 126,064,252
+    sha256          : 27622d04698a983ddc2ecdb1256f5e214bd4ad390c19af003f6aea6d20d00f55
     applicationId   : com.feiniu.tv.music.diaga
     桌面显示名      : 飞牛A·关Impeller
     Renderer        : EnableImpeller=false（关闭 Impeller）
@@ -16,8 +16,8 @@
     DIAG_TAG        : (无)
 
 [B] app-hisense-impeller-default-debug.apk
-    字节数          : 126,016,612
-    sha256          : 4666b3950ad3675a8afadc0bc03307b454d050691a01961d43424cb048635193
+    字节数          : 126,064,232
+    sha256          : fafcc6a773d3a3d7f65b6f3cd2ac66b911223a627a3f8a041b21da40dedcc32b
     applicationId   : com.feiniu.tv.music.diagb
     桌面显示名      : 飞牛B·默认后端
     Renderer        : 无任何后端 meta-data（Flutter 默认后端）
@@ -28,8 +28,8 @@
     DIAG_TAG        : (无)
 
 [C] app-hisense-impeller-gles-debug.apk
-    字节数          : 126,016,656
-    sha256          : a37b1b8c34f87c01bddd7e2d39fdc0edc2ae940987f73c650996e3b66809b239
+    字节数          : 126,064,276
+    sha256          : f5fd263b6c9f5314ad07f5e7874fd808fe15586a81f41407c76437a50dce4618
     applicationId   : com.feiniu.tv.music.diagc
     桌面显示名      : 飞牛C·GLES后端
     Renderer        : ImpellerBackend=opengles
@@ -40,8 +40,8 @@
     DIAG_TAG        : (无)
 
 [D] app-hisense-no-impeller-release.apk
-    字节数          : 44,167,295
-    sha256          : 6f4379a6169335e39e648fae3b5a8b3cff1948c5feda685ed8bc70e37d37c8a8
+    字节数          : 44,265,947
+    sha256          : 774fb153385cf3755933b08c1551987c3674e717c08897d383b9bf7cd09857fa
     applicationId   : com.feiniu.tv.music.diagd
     桌面显示名      : 飞牛D·Rel关Impeller
     Renderer        : EnableImpeller=false（关闭 Impeller）
@@ -52,8 +52,8 @@
     DIAG_TAG        : (无)
 
 [E] app-hisense-engine-smoke.apk
-    字节数          : 120,439,820
-    sha256          : d806d32caef3411309d7219bd16738e39c6747b4c7809a020d304c41976b547f
+    字节数          : 120,454,536
+    sha256          : 63e3b1e7d17895309af85ab1ccf75d531491037fab2bbbf45a2563574313f693
     applicationId   : com.feiniu.tv.music.smoke
     桌面显示名      : Smoke·插件版
     Renderer        : 无任何后端 meta-data（Flutter 默认后端）
@@ -64,8 +64,8 @@
     DIAG_TAG        : smoke-plugins
 
 [F] app-hisense-engine-smoke-no-plugins.apk
-    字节数          : 120,439,812
-    sha256          : 8fc0e3546b548fd15efd258a9c30cebcee96f7e2f0798dddad1f5b9324588567
+    字节数          : 120,454,528
+    sha256          : 106162fc56a827e516898605c62bd5630c4c0d3dfaccaa8051aa961f3d3115e9
     applicationId   : com.feiniu.tv.music.smokenp
     桌面显示名      : Smoke·无插件
     Renderer        : 无任何后端 meta-data（Flutter 默认后端）
@@ -76,8 +76,8 @@
     DIAG_TAG        : smoke-no-plugins
 
 [G] app-hisense-release.apk
-    字节数          : 44,167,259
-    sha256          : e1acf7004aaafb39783810456526bd8d6ba2b0ae80d0d4aaed742cc9e8b717a4
+    字节数          : 44,265,911
+    sha256          : 6e587ea6208efed6e03ab93da30eaaba4295683275d1ce693545d92750d3c1c5
     applicationId   : com.feiniu.tv.music.rel
     桌面显示名      : 飞牛·正式版
     Renderer        : 无任何后端 meta-data（Flutter 默认后端）

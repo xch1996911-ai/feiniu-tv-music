@@ -1,14 +1,14 @@
 === flutter ===
 Flutter 3.47.6 • channel stable • https://github.com/flutter/flutter.git
-Framework • revision 5fc346839b (4 weeks ago) • 2026-09-30 15:02:49 -0700
-Engine • hash b8c8d3d8d5d0095127057f8a29ca8cc53da2167c (revision 692136cb65) (25 days ago) • 2026-09-30 00:56:59.000Z
+Framework • revision 5fc346839b (3 months ago) • 2026-09-30 15:02:49 -0700
+Engine • hash b8c8d3d8d5d0095127057f8a29ca8cc53da2167c (revision 692136cb65) (2 months ago) • 2026-09-30 00:56:59.000Z
 Tools • Dart 3.13.5 • DevTools 2.60.0
 === java ===
-openjdk version "17.0.20.1" 2026-08-18
-OpenJDK Runtime Environment Temurin-17.0.20.1+1 (build 17.0.20.1+1)
-OpenJDK 64-Bit Server VM Temurin-17.0.20.1+1 (build 17.0.20.1+1, mixed mode, sharing)
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
 === python ===
-Python 3.12.3
+Python 3.14.4
 === gradle wrapper ===
 distributionBase=GRADLE_USER_HOME
 distributionPath=wrapper/dists
@@ -21,8 +21,8 @@ Loading package information...                                                  
 
 Resolving dependencies...
 Downloading packages...
-+ _fe_analyzer_shared 103.0.0 (110.0.0 available)
-+ analyzer 13.3.0 (14.6.0 available)
++ _fe_analyzer_shared 103.0.0 (112.0.0 available)
++ analyzer 13.3.0 (14.8.0 available)
 + args 2.7.0
 + async 2.13.1
 + audio_service 0.18.19
@@ -32,13 +32,13 @@ Downloading packages...
 + boolean_selector 2.1.2
 + characters 1.4.1
 + cli_config 0.2.0
-+ cli_util 0.6.0
++ cli_util 0.6.2
 + clock 1.1.3
-+ code_assets 2.1.0
++ code_assets 2.2.0
 + collection 1.19.1
 + convert 3.1.2
-+ coverage 1.16.0
-+ crypto 3.0.7
++ coverage 1.16.2
++ crypto 3.0.8
 + dio 5.11.1
 + dio_web_adapter 2.2.2
 + fake_async 1.3.3
@@ -46,7 +46,7 @@ Downloading packages...
 + file 7.0.1
 + fixnum 1.1.1
 + flutter 0.0.0 from sdk flutter
-+ flutter_cache_manager 3.4.5
++ flutter_cache_manager 3.6.0
 + flutter_lints 4.0.0 (6.0.0 available)
 + flutter_secure_storage 9.2.4 (11.2.0 available)
 + flutter_secure_storage_linux 1.2.3 (3.0.3 available)
@@ -59,13 +59,13 @@ Downloading packages...
 + frontend_server_client 4.2.0
 + glob 2.2.0
 + hooks 2.2.0
-+ http 1.6.0
++ http 1.7.0
 + http_multi_server 3.2.3
-+ http_parser 4.1.2
++ http_parser 4.1.3
 + io 1.1.0
-+ jni 1.1.0
-+ jni_flutter 1.0.4+1
-+ jni_util 1.0.0
++ jni 1.3.0
++ jni_flutter 1.1.1
++ jni_util 1.0.1
 + js 0.6.7 (0.7.2 available)
 + just_audio 0.9.46 (0.10.6 available)
 + just_audio_platform_interface 4.6.0
@@ -81,48 +81,48 @@ Downloading packages...
 + mime 2.1.0
 + nested 1.0.0
 + node_preamble 2.0.2
-+ objective_c 9.6.2
++ objective_c 9.6.4
 + package_config 2.2.0 (3.0.0 available)
 + path 1.9.1
-+ path_provider 2.1.6
-+ path_provider_android 2.3.1
-+ path_provider_foundation 2.6.0
-+ path_provider_linux 2.2.2
++ path_provider 2.1.7
++ path_provider_android 2.3.2
++ path_provider_foundation 2.6.1
++ path_provider_linux 2.2.3
 + path_provider_platform_interface 2.1.3
-+ path_provider_windows 2.3.0
++ path_provider_windows 2.3.1
 + pinyin 3.3.0
 + platform 3.2.0
 + plugin_platform_interface 2.1.8
 + pool 1.5.3
-+ provider 6.1.5+1
++ provider 6.1.6
 + pub_semver 2.2.1
-+ qr 4.0.0
++ qr 4.0.1
 + record_use 1.1.1
 + rxdart 0.28.0
 + shelf 1.4.3
-+ shelf_packages_handler 3.0.2
-+ shelf_static 1.2.0
++ shelf_packages_handler 3.0.3
++ shelf_static 1.2.1
 + shelf_web_socket 3.0.0
 + sky_engine 0.0.0 from sdk flutter
 + source_map_stack_trace 2.1.2
 + source_maps 0.10.14
 + source_span 1.10.2
-+ sqflite 2.4.5
-+ sqflite_android 2.4.5
-+ sqflite_common 2.5.14
-+ sqflite_darwin 2.4.4+1
-+ sqflite_platform_interface 2.4.3
++ sqflite 2.4.8
++ sqflite_android 2.4.8
++ sqflite_common 2.5.19
++ sqflite_darwin 2.4.6
++ sqflite_platform_interface 2.4.4+1
 + stack_trace 1.12.2
 + stream_channel 2.1.4
 + string_scanner 1.4.1
-+ synchronized 3.5.0
++ synchronized 3.6.1+3
 + term_glyph 1.2.2
-+ test 1.31.1 (1.33.0 available)
-+ test_api 0.7.12 (0.7.15 available)
-+ test_core 0.6.18 (0.6.21 available)
++ test 1.31.1 (1.34.0 available)
++ test_api 0.7.12 (0.7.16 available)
++ test_core 0.6.18 (0.6.22 available)
 + typed_data 1.4.0
-+ uuid 4.6.0
-+ vector_math 2.4.3
++ uuid 4.7.0
++ vector_math 2.4.4
 + vm_service 15.4.0
 + watcher 1.2.1
 + web 1.1.2
@@ -238,52 +238,52 @@ Preparing "Install CMake 3.22.1 v.3.22.1".
 Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
 "Install CMake 3.22.1 v.3.22.1" complete.
 "Install CMake 3.22.1 v.3.22.1" finished.
-Running Gradle task 'assembleDebug'...                            201.7s
+Running Gradle task 'assembleDebug'...                            192.9s
 ✓ Built build/app/outputs/flutter-apk/app-debug.apk
-dist/app-hisense-no-impeller-debug.apk = 126016632 bytes
+dist/app-hisense-no-impeller-debug.apk = 126064252 bytes
 
 ==================== 变体 B ====================
-Running Gradle task 'assembleDebug'...                              5.0s
+Running Gradle task 'assembleDebug'...                              4.5s
 ✓ Built build/app/outputs/flutter-apk/app-debug.apk
-dist/app-hisense-impeller-default-debug.apk = 126016612 bytes
+dist/app-hisense-impeller-default-debug.apk = 126064232 bytes
 
 ==================== 变体 C ====================
-Running Gradle task 'assembleDebug'...                              3.8s
+Running Gradle task 'assembleDebug'...                              3.1s
 ✓ Built build/app/outputs/flutter-apk/app-debug.apk
-dist/app-hisense-impeller-gles-debug.apk = 126016656 bytes
+dist/app-hisense-impeller-gles-debug.apk = 126064276 bytes
 
 ==================== 变体 D ====================
 Running Gradle task 'assembleRelease'...                        
 Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 6672 bytes (99.6% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
 Caught exception: Already watching path: /home/runner/work/feiniu-tv-music/feiniu-tv-music/android
-Running Gradle task 'assembleRelease'...                           76.1s
-✓ Built build/app/outputs/flutter-apk/app-release.apk (44.2MB)
-dist/app-hisense-no-impeller-release.apk = 44167295 bytes
+Running Gradle task 'assembleRelease'...                           72.1s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (44.3MB)
+dist/app-hisense-no-impeller-release.apk = 44265947 bytes
 
 ==================== 变体 E ====================
-Running Gradle task 'assembleDebug'...                             15.3s
+Running Gradle task 'assembleDebug'...                             15.4s
 ✓ Built build/app/outputs/flutter-apk/app-debug.apk
-dist/app-hisense-engine-smoke.apk = 120439820 bytes
+dist/app-hisense-engine-smoke.apk = 120454536 bytes
 
 ==================== 变体 F ====================
-Running Gradle task 'assembleDebug'...                             13.2s
+Running Gradle task 'assembleDebug'...                             12.9s
 ✓ Built build/app/outputs/flutter-apk/app-debug.apk
-dist/app-hisense-engine-smoke-no-plugins.apk = 120439812 bytes
+dist/app-hisense-engine-smoke-no-plugins.apk = 120454528 bytes
 
 ==================== 变体 G ====================
 Running Gradle task 'assembleRelease'...                        
 Caught exception: Already watching path: /home/runner/work/feiniu-tv-music/feiniu-tv-music/android
-Running Gradle task 'assembleRelease'...                           27.9s
-✓ Built build/app/outputs/flutter-apk/app-release.apk (44.2MB)
-dist/app-hisense-release.apk = 44167259 bytes
-total 690732
-drwxr-xr-x  2 runner runner      4096 Oct 25 16:21 .
-drwxr-xr-x 13 runner runner      4096 Oct 25 16:15 ..
--rw-r--r--  1 runner runner      5422 Oct 25 16:21 MANIFEST.txt
--rw-r--r--  1 runner runner 120439812 Oct 25 16:20 app-hisense-engine-smoke-no-plugins.apk
--rw-r--r--  1 runner runner 120439820 Oct 25 16:20 app-hisense-engine-smoke.apk
--rw-r--r--  1 runner runner 126016612 Oct 25 16:18 app-hisense-impeller-default-debug.apk
--rw-r--r--  1 runner runner 126016656 Oct 25 16:18 app-hisense-impeller-gles-debug.apk
--rw-r--r--  1 runner runner 126016632 Oct 25 16:18 app-hisense-no-impeller-debug.apk
--rw-r--r--  1 runner runner  44167295 Oct 25 16:20 app-hisense-no-impeller-release.apk
--rw-r--r--  1 runner runner  44167259 Oct 25 16:21 app-hisense-release.apk
+Running Gradle task 'assembleRelease'...                           25.8s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (44.3MB)
+dist/app-hisense-release.apk = 44265911 bytes
+total 691088
+drwxr-xr-x  2 runner runner      4096 Dec 26 16:54 .
+drwxr-xr-x 13 runner runner      4096 Dec 26 16:48 ..
+-rw-r--r--  1 runner runner      5422 Dec 26 16:54 MANIFEST.txt
+-rw-r--r--  1 runner runner 120454528 Dec 26 16:53 app-hisense-engine-smoke-no-plugins.apk
+-rw-r--r--  1 runner runner 120454536 Dec 26 16:53 app-hisense-engine-smoke.apk
+-rw-r--r--  1 runner runner 126064232 Dec 26 16:51 app-hisense-impeller-default-debug.apk
+-rw-r--r--  1 runner runner 126064276 Dec 26 16:52 app-hisense-impeller-gles-debug.apk
+-rw-r--r--  1 runner runner 126064252 Dec 26 16:51 app-hisense-no-impeller-debug.apk
+-rw-r--r--  1 runner runner  44265947 Dec 26 16:53 app-hisense-no-impeller-release.apk
+-rw-r--r--  1 runner runner  44265911 Dec 26 16:54 app-hisense-release.apk
